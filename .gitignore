@@ -1,0 +1,1279 @@
+# .gitignore
+# ignore scala compiler output
+target/
+
+# ignore IDE project files
+.idea/
+
+# ignore IDE run configuration files
+*.iml
+
+# ignore IDE log files
+*.log
+
+# ignore IDE debug files
+*.swp
+
+# ignore IDE temp files
+*.tmp
+
+# ignore IDE workspace files
+workspace.xml
+
+# ignore IDE build files
+*.class
+*.jar
+
+# ignore IDE launch files
+*.launch
+
+# ignore IDE run configuration files
+*.run
+
+# ignore IDE project configuration files
+*.ipr
+
+# ignore IDE project settings files
+*.iws
+
+# ignore IDE system files
+*.sys
+
+# ignore IDE run configuration files
+run.config
+
+# ignore IDE project files
+*.project
+
+# ignore IDE build files
+*.bui
+
+# ignore Eclipse project files
+.eclipse/
+
+# ignore IntelliJ project files
+*.idea/
+
+# ignore Maven project files
+target/
+
+# ignore Maven assembly files
+assembly/
+
+# ignore Maven war files
+*.war
+
+# ignore Maven ear files
+*.ear
+
+# ignore Maven jar files
+*.jar
+
+# ignore Maven pom files
+pom.xml
+
+# ignore Maven dependency files
+*.pom
+
+# ignore Maven target files
+target/
+
+# ignore Scala compiler output
+*.class
+
+# ignore Scala test files
+*.test
+
+# ignore Scala scalastyle files
+scalameter/
+
+# ignore Scala scalafmt files
+target/
+
+# ignore IntelliJ IDEA files
+.idea/
+
+# ignore IntelliJ IDEA system files
+*.iml
+
+# ignore IntelliJ IDEA project files
+*.ipr
+
+# ignore IntelliJ IDEA workspace files
+*.iws
+
+# ignore IntelliJ IDEA run configuration files
+*.run
+
+# ignore IntelliJ IDEA launch files
+*.launch
+
+# ignore IntelliJ IDEA project configuration files
+*.project
+
+# ignore IntelliJ IDEA settings files
+*.settings
+
+# ignore IntelliJ IDEA project files
+*.iml
+
+# ignore IntelliJ IDEA build files
+*.class
+
+# ignore IntelliJ IDEA run configuration files
+*.run
+
+# ignore IntelliJ IDEA launch files
+*.launch
+
+# ignore IntelliJ IDEA workspace files
+*.iws
+
+# ignore IntelliJ IDEA project configuration files
+*.ipr
+
+# ignore IntelliJ IDEA project files
+*.idea/
+
+# ignore IntelliJ IDEA system files
+*.sys
+
+# ignore IntelliJ IDEA project files
+*.prj
+
+# ignore IntelliJ IDEA run configuration files
+*.launch
+
+# ignore Java compiler output
+*.class
+
+# ignore Java build files
+*.class
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.iml
+
+# ignore Java configuration files
+*.config
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.prj
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java build files
+*.class
+
+# ignore Java launch files
+*.launch
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java build files
+*.class
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java build files
+*.class
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java build files
+*.class
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.prj
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java build files
+*.class
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.project
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java build files
+*.class
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.class
+
+# ignore Java project files
+*.project
+
+# ignore Java system files
+*.sys
+
+# ignore Java configuration files
+*.config
+
+# ignore Java project files
+*.ipr
+
+# ignore Java system files
+*.sys
+
+# ignore Java project files
+*.iws
+
+# ignore Java run configuration files
+*.run
+
+# ignore Java launch files
+*.launch
+
+# ignore Java project files
+*.prj
+
+# ignore Java system files
+*.sys
+
+# ignore Java test files
+*.test
+
+# ignore Java build files
+*.
